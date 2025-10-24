@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registro</title>
+    <link rel="stylesheet" href="../css/registroForm.css">
+</head>
+<body>
+    <h1 id="titulo">registrate en unos sencillos pasos !</h1>
+    <form id="formulario">
+       <input type="text" name="nombre" id="name_inp" placeholder="FIRST NAME">
+       <div class="div" id="msj_error_nombre"></div>
+       <input type="text" name="apellido" id="apellido_inp" placeholder="LAST NAME">
+       <div class="div" id="msj_error_apellido"></div>
+       <input type="text" name="userName" id="user_name_inp" placeholder="USERNAME">
+       <div class="div" id="msj_error_username"></div>
+       <input type="email" name="email" id="email_inp" placeholder="EMAIL ADDRESS">
+       <div class="div" id="msj_error_email"></div>
+       <input type="password" name="password" id="password_inp" placeholder="PASSWORD">
+       <div class="div" id="msj_error_password"></div>
+       <input type="submit" id="btn_submit">
+       <div id="msj_backend"></div>
+    </form>
+    <script src="../js/registroForm.js"></script>
+</body>
+</html>

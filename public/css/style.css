@@ -1,0 +1,87 @@
+.header_container{
+    height: 145px;
+    background-image: url('images/bg-header.png');
+    overflow: hidden;
+}
+#central_container{
+    font-family: 'Roboto Condensed';
+    font-weight: bold;
+    display: flex;
+    background-color: #FFFFFF;
+    width: 940px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 47px;
+}
+.head_text{
+    width: fit-content;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    margin-left: 26px;
+    margin-right: 246px;
+    font-size: 20px;
+}
+.nav_container{
+   font-size: 14px;
+   margin-top: 16px;
+}
+.nav_container a {
+    text-decoration: none;
+    margin-right: 45px;
+}
+.main_container{
+    font-family: 'Roboto';
+    display: flex;
+    overflow: hidden;
+    width: 938px;
+    margin-left: auto;
+    margin-right: auto;
+}
+input, textarea{
+    display: block;
+    border-color: #EEEEEE;
+    background-color: #FAFAFA;
+}
+textarea{
+    width: 492px;
+    height: 202px;
+    
+}
+#formulario input{
+    margin-bottom: 12px;
+}
+#btn_env{
+    margin-bottom: 0px;
+    margin-top: 12px;
+}
+.titulo{
+    padding-left: 25px;
+    border-left: 6px solid #AEAEAE;
+}
+.titulo h1{
+    font-size: 24px;
+}
+.titulo p{
+    font-size: 15px;
+}
+.titulo_B h2{
+    font-size: 18px;
+}
+.titulo_B p{
+    font-size: 15px;
+}
+#A{
+    margin-right: 70px;
+}
+#futer{
+    background-color: #474747;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #FFFFFF;
+    height: 64px;
+}
+#futer p{
+    margin: 0px;
+}
